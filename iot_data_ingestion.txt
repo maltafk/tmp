@@ -1,4 +1,8 @@
 I am ingesting real-time data.
 New data ingested.
 I am ingesting real-time data
+<<<<<<< HEAD
 Main bugfix 2
+=======
+feature_bugfix_02 is fixing ingested
+>>>>>>> feature_bugfix_02
